@@ -28,11 +28,11 @@ MySQL 8, VS Code, Git
 ## Screenshots
 
 ### Tables created
-![Tables](docs/tables.png)
+![Tables](docs/tables(2).png)
 
 ### Employee details view
-![Employees](docs/employees.png)
+![Employees](docs/employees(2).png)
 
 ### Analytical queries output
-![Queries](docs/queries.png)
+![Queries](docs/queries(2).png)
 
